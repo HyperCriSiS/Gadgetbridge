@@ -1,0 +1,20 @@
+plugins {
+    id 'com.android.application' version '8.6.1'
+}
+android {
+    namespace 'nodomain.freeyourgadget.wearosbridge'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'nodomain.freeyourgadget.wearosbridge'
+        minSdk 31
+        targetSdk 34
+        versionCode 1
+        versionName '0.1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}

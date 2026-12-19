@@ -126,6 +126,13 @@ android {
     }
 
     buildTypes {
+        watchbridge {
+            initWith debug
+            matchingFallbacks = ['debug']
+            applicationIdSuffix '.watchbridge'
+            versionNameSuffix '-watchbridge'
+        }
+
         release {
             minifyEnabled true
             proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"

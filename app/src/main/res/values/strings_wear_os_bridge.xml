@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="devicetype_wear_os_bridge">Wear OS Battery Bridge (experimental)</string>
+</resources>

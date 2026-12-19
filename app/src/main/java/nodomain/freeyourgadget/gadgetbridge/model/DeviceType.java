@@ -46,6 +46,7 @@ import nodomain.freeyourgadget.gadgetbridge.devices.colmi.ColmiR06Coordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.colmi.ColmiR09Coordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.colmi.ColmiR10Coordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.cycling_sensor.coordinator.CyclingSensorCoordinator;
+import nodomain.freeyourgadget.gadgetbridge.devices.wearosbridge.WearOsBridgeCoordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.divoom.PixooCoordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.domyos.DomyosT540Coordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.femometer.FemometerVinca2DeviceCoordinator;
@@ -583,7 +584,8 @@ public enum DeviceType {
     CYCLING_SENSOR(CyclingSensorCoordinator.class),
     BLE_GATT_CLIENT(BleGattClientCoordinator.class),
     MARSTEK_B2500(MarstekB2500DeviceCoordinator.class),
-    TEST(TestDeviceCoordinator.class);
+    TEST(TestDeviceCoordinator.class),
+    WEAR_OS_BRIDGE(WearOsBridgeCoordinator.class);
 
     private DeviceCoordinator coordinator;
 
